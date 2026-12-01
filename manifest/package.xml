@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://sforce.com">
+    <types>
+        <members>*</members>
+        <members>Account</members>
+        <members>Contact</members>
+        <name>CustomObject</name>
+    </types>
+    <types><members>*</members><name>CustomTab</name></types>
+    <types><members>*</members><name>CustomApplication</name></types>
+    <types><members>*</members><name>Layout</name></types>
+    <types><members>*</members><name>FlexiPage</name></types>
+    <types><members>*</members><name>CustomMetadata</name></types>
+    <types><members>*</members><name>CustomNotificationType</name></types>
+    <types><members>*</members><name>CustomPermission</name></types>
+    <types><members>*</members><name>PermissionSet</name></types>
+    <types><members>*</members><name>PermissionSetGroup</name></types>
+    <types><members>*</members><name>Group</name></types>
+    <types><members>*</members><name>Role</name></types>
+    <types><members>*</members><name>MatchingRule</name></types>
+    <types><members>*</members><name>DuplicateRule</name></types>
+    <types><members>*</members><name>SharingRules</name></types>
+    <types><members>*</members><name>ApprovalProcess</name></types>
+    <types><members>*</members><name>Flow</name></types>
+    <types><members>*</members><name>ApexClass</name></types>
+    <types><members>*</members><name>ApexTrigger</name></types>
+    <types><members>*</members><name>LightningComponentBundle</name></types>
+    <types><members>*</members><name>ReportType</name></types>
+    <types><members>*</members><name>Report</name></types>
+    <types><members>*</members><name>Dashboard</name></types>
+    <types><members>*</members><name>EmailTemplate</name></types>
+    <types><members>*</members><name>Settings</name></types>
+    <version>66.0</version>
+</Package>
