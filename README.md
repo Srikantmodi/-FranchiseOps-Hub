@@ -1,8 +1,5 @@
 # -FranchiseOps-Hub
 FranchiseOps Hub: Multi-Outlet Franchise Operations, Royalty and Store Compliance Platform
-# FranchiseOps Hub
-
-Multi-Outlet Franchise Operations, Royalty and Store Compliance Platform, built on Salesforce.
 
 ## Project Links
 | Problem Statement Document | [Open document](https://docs.google.com/document/d/1Jkz0MupSu21UsgCADh6SdIJkBjQ6-p1menib2VYB-JE/edit?usp=sharing) |
