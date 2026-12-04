@@ -1,0 +1,6 @@
+Store_Audit__r:Store_Audit__c:Audit_Ref__c,Outlet__r:Franchise_Outlet__c:Outlet_Code__c,Reason__c,Severity__c,Fix_Deadline__c,Resolution_Status__c,Resolved_On__c,Resolution_Notes__c,Legal_Escalated_On__c,Region__c,OwnerId
+HYD001-20261104,HYD001,Critical Safety Failure,Critical,2026-12-18T09:00:00Z,Open,,,,South,{{USER_AUDITOR}}
+DEL002-20261120,DEL002,Low Audit Score,Standard,2026-12-14T09:00:00Z,Open,,,,North,{{USER_AUDITOR}}
+BLR003-20261020,BLR003,Low Audit Score,Standard,2026-11-03T09:00:00Z,Resolved,2026-11-02T10:30:00Z,Re-training completed and signage replaced; photos attached as evidence EV-BLR003-1.,,South,{{USER_AUDITOR}}
+JAI001-20261008,JAI001,Critical Safety Failure,Critical,2026-10-22T09:00:00Z,Resolved,2026-10-18T12:00:00Z,Cold-storage unit repaired and recalibrated; temperature log attached as evidence.,,North,{{USER_AUDITOR}}
+DEL001-20261015,DEL001,Low Audit Score,Standard,2026-10-29T09:00:00Z,Resolved,2026-10-27T15:45:00Z,Corrective actions closed after re-inspection by the regional office; evidence uploaded.,,North,{{USER_AUDITOR}}

@@ -1,0 +1,13 @@
+Name,Zone_PIN_Code__c,City_Region__c,Region__c,Max_Allowed_Outlets__c,OwnerId
+Banjara Hills Zone,500034,Hyderabad,South,2,{{USER_VP}}
+HITEC City Zone,500081,Hyderabad,South,3,{{USER_VP}}
+MG Road Zone,560001,Bengaluru,South,3,{{USER_VP}}
+Bellandur Zone,560103,Bengaluru,South,3,{{USER_VP}}
+Chennai Central Zone,600001,Chennai,South,3,{{USER_VP}}
+Ernakulam Zone,682001,Kochi,South,2,{{USER_VP}}
+Connaught Place Zone,110001,Delhi,North,4,{{USER_VP}}
+Saket Zone,110017,Delhi,North,3,{{USER_VP}}
+Cyber Hub Zone,122002,Gurugram,North,3,{{USER_VP}}
+Sector 17 Zone,160017,Chandigarh,North,3,{{USER_VP}}
+MI Road Zone,302001,Jaipur,North,3,{{USER_VP}}
+Hazratganj Zone,226001,Lucknow,North,2,{{USER_VP}}

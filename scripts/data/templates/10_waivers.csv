@@ -1,0 +1,5 @@
+Royalty_Statement__r:Royalty_Statement__c:POS_Period_Key__c,Waiver_Type__c,Requested_Amount__c,Justification__c,Status__c
+BLR002-202610,Royalty Adjustment,2500,Credit for a documented POS outage on 12 October that cut weekend sales.,Approved
+BLR004-202609,Late Fee Waiver,1200,Payment delayed by a bank holiday and a failed transfer; paid within two days of the due date.,Approved
+JAI002-202610,Royalty Adjustment,5000,Requested relief for a festival-week closure; closure was voluntary.,Rejected
+DEL005-202610,Late Fee Waiver,3000,Drafted for review; awaiting supporting bank advice.,Draft

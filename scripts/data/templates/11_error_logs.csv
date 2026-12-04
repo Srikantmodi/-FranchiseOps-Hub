@@ -1,0 +1,4 @@
+Source__c,Component_Name__c,Severity__c,Message__c,Related_Record_Id__c,Retry_Count__c,Status__c,OwnerId
+Flow,Flow_CureNotice_AfterSave,Error,[SAMPLE] Seed record for the demo: a record-triggered flow could not update the outlet because it was locked by another transaction.,,0,New,{{USER_VP}}
+Batch,OverdueRoyaltyBatch,Warning,[SAMPLE] Seed record for the demo: 1 of 200 statements was skipped because the due date was blank.,,0,Resolved,{{USER_VP}}
+Integration,ErpInvoiceSyncQueueable,Error,[SAMPLE] Seed record for the demo: mock ERP returned HTTP 500; the finalizer retried and logged the payload.,,2,Retried,{{USER_VP}}

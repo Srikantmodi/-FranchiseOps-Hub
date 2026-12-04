@@ -1,0 +1,161 @@
+Name,Store_Audit__r:Store_Audit__c:Audit_Ref__c,Category__c,Weight__c,Result__c,Is_Critical_Safety__c,Observation__c,Evidence_Reference__c
+Cold storage temperature within limits,HYD001-20261104,Food Safety,10,Fail,true,Not compliant at time of audit.,EV-HYD001-20261104-1
+Hand-wash and hygiene stations stocked,HYD001-20261104,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-HYD001-20261104-2
+Brand signage and uniforms to standard,HYD001-20261104,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-HYD001-20261104-3
+Staff food-safety training records current,HYD001-20261104,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-HYD001-20261104-4
+Kitchen equipment calibrated and serviced,HYD001-20261104,Equipment,4,Pass,false,Checked on site; meets standard.,EV-HYD001-20261104-5
+Waste disposal follows procedure,HYD001-20261104,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-HYD001-20261104-6
+Menu and pricing match brand sheet,HYD001-20261104,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-HYD001-20261104-7
+Pest-control log up to date,HYD001-20261104,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-HYD001-20261104-8
+Cold storage temperature within limits,HYD002-20261110,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-HYD002-20261110-1
+Hand-wash and hygiene stations stocked,HYD002-20261110,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-HYD002-20261110-2
+Brand signage and uniforms to standard,HYD002-20261110,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-HYD002-20261110-3
+Staff food-safety training records current,HYD002-20261110,Staff and Training,5,Pass,false,Checked on site; meets standard.,EV-HYD002-20261110-4
+Kitchen equipment calibrated and serviced,HYD002-20261110,Equipment,4,Pass,false,Checked on site; meets standard.,EV-HYD002-20261110-5
+Waste disposal follows procedure,HYD002-20261110,Hygiene,3,Pass,false,Checked on site; meets standard.,EV-HYD002-20261110-6
+Menu and pricing match brand sheet,HYD002-20261110,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-HYD002-20261110-7
+Pest-control log up to date,HYD002-20261110,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-HYD002-20261110-8
+Cold storage temperature within limits,HYD004-20261112,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-HYD004-20261112-1
+Hand-wash and hygiene stations stocked,HYD004-20261112,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-HYD004-20261112-2
+Brand signage and uniforms to standard,HYD004-20261112,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-HYD004-20261112-3
+Staff food-safety training records current,HYD004-20261112,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-HYD004-20261112-4
+Kitchen equipment calibrated and serviced,HYD004-20261112,Equipment,4,Pass,false,Checked on site; meets standard.,EV-HYD004-20261112-5
+Waste disposal follows procedure,HYD004-20261112,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-HYD004-20261112-6
+Menu and pricing match brand sheet,HYD004-20261112,Brand Standards,2,Pass,false,Checked on site; meets standard.,EV-HYD004-20261112-7
+Pest-control log up to date,HYD004-20261112,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-HYD004-20261112-8
+Cold storage temperature within limits,BLR001-20261102,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-BLR001-20261102-1
+Hand-wash and hygiene stations stocked,BLR001-20261102,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-BLR001-20261102-2
+Brand signage and uniforms to standard,BLR001-20261102,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-BLR001-20261102-3
+Staff food-safety training records current,BLR001-20261102,Staff and Training,5,Pass,false,Checked on site; meets standard.,EV-BLR001-20261102-4
+Kitchen equipment calibrated and serviced,BLR001-20261102,Equipment,4,Pass,false,Checked on site; meets standard.,EV-BLR001-20261102-5
+Waste disposal follows procedure,BLR001-20261102,Hygiene,3,Pass,false,Checked on site; meets standard.,EV-BLR001-20261102-6
+Menu and pricing match brand sheet,BLR001-20261102,Brand Standards,2,Pass,false,Checked on site; meets standard.,EV-BLR001-20261102-7
+Pest-control log up to date,BLR001-20261102,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-BLR001-20261102-8
+Cold storage temperature within limits,BLR002-20261028,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-BLR002-20261028-1
+Hand-wash and hygiene stations stocked,BLR002-20261028,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-BLR002-20261028-2
+Brand signage and uniforms to standard,BLR002-20261028,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-BLR002-20261028-3
+Staff food-safety training records current,BLR002-20261028,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-BLR002-20261028-4
+Kitchen equipment calibrated and serviced,BLR002-20261028,Equipment,4,Partial,false,Partly compliant; follow-up needed.,EV-BLR002-20261028-5
+Waste disposal follows procedure,BLR002-20261028,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-BLR002-20261028-6
+Menu and pricing match brand sheet,BLR002-20261028,Brand Standards,2,Pass,false,Checked on site; meets standard.,EV-BLR002-20261028-7
+Pest-control log up to date,BLR002-20261028,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-BLR002-20261028-8
+Cold storage temperature within limits,BLR003-20261020,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-BLR003-20261020-1
+Hand-wash and hygiene stations stocked,BLR003-20261020,Hygiene,8,Partial,false,Partly compliant; follow-up needed.,EV-BLR003-20261020-2
+Brand signage and uniforms to standard,BLR003-20261020,Brand Standards,6,Partial,false,Partly compliant; follow-up needed.,EV-BLR003-20261020-3
+Staff food-safety training records current,BLR003-20261020,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-BLR003-20261020-4
+Kitchen equipment calibrated and serviced,BLR003-20261020,Equipment,4,Pass,false,Checked on site; meets standard.,EV-BLR003-20261020-5
+Waste disposal follows procedure,BLR003-20261020,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-BLR003-20261020-6
+Menu and pricing match brand sheet,BLR003-20261020,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-BLR003-20261020-7
+Pest-control log up to date,BLR003-20261020,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-BLR003-20261020-8
+Cold storage temperature within limits,BLR004-20261115,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-BLR004-20261115-1
+Hand-wash and hygiene stations stocked,BLR004-20261115,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-BLR004-20261115-2
+Brand signage and uniforms to standard,BLR004-20261115,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-BLR004-20261115-3
+Staff food-safety training records current,BLR004-20261115,Staff and Training,5,Pass,false,Checked on site; meets standard.,EV-BLR004-20261115-4
+Kitchen equipment calibrated and serviced,BLR004-20261115,Equipment,4,Partial,false,Partly compliant; follow-up needed.,EV-BLR004-20261115-5
+Waste disposal follows procedure,BLR004-20261115,Hygiene,3,Pass,false,Checked on site; meets standard.,EV-BLR004-20261115-6
+Menu and pricing match brand sheet,BLR004-20261115,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-BLR004-20261115-7
+Pest-control log up to date,BLR004-20261115,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-BLR004-20261115-8
+Cold storage temperature within limits,BLR005-20261030,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-BLR005-20261030-1
+Hand-wash and hygiene stations stocked,BLR005-20261030,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-BLR005-20261030-2
+Brand signage and uniforms to standard,BLR005-20261030,Brand Standards,6,Partial,false,Partly compliant; follow-up needed.,EV-BLR005-20261030-3
+Staff food-safety training records current,BLR005-20261030,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-BLR005-20261030-4
+Kitchen equipment calibrated and serviced,BLR005-20261030,Equipment,4,Pass,false,Checked on site; meets standard.,EV-BLR005-20261030-5
+Waste disposal follows procedure,BLR005-20261030,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-BLR005-20261030-6
+Menu and pricing match brand sheet,BLR005-20261030,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-BLR005-20261030-7
+Pest-control log up to date,BLR005-20261030,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-BLR005-20261030-8
+Cold storage temperature within limits,MAA001-20261108,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-MAA001-20261108-1
+Hand-wash and hygiene stations stocked,MAA001-20261108,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-MAA001-20261108-2
+Brand signage and uniforms to standard,MAA001-20261108,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-MAA001-20261108-3
+Staff food-safety training records current,MAA001-20261108,Staff and Training,5,Pass,false,Checked on site; meets standard.,EV-MAA001-20261108-4
+Kitchen equipment calibrated and serviced,MAA001-20261108,Equipment,4,Partial,false,Partly compliant; follow-up needed.,EV-MAA001-20261108-5
+Waste disposal follows procedure,MAA001-20261108,Hygiene,3,Pass,false,Checked on site; meets standard.,EV-MAA001-20261108-6
+Menu and pricing match brand sheet,MAA001-20261108,Brand Standards,2,Pass,false,Checked on site; meets standard.,EV-MAA001-20261108-7
+Pest-control log up to date,MAA001-20261108,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-MAA001-20261108-8
+Cold storage temperature within limits,MAA002-20261118,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-MAA002-20261118-1
+Hand-wash and hygiene stations stocked,MAA002-20261118,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-MAA002-20261118-2
+Brand signage and uniforms to standard,MAA002-20261118,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-MAA002-20261118-3
+Staff food-safety training records current,MAA002-20261118,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-MAA002-20261118-4
+Kitchen equipment calibrated and serviced,MAA002-20261118,Equipment,4,Pass,false,Checked on site; meets standard.,EV-MAA002-20261118-5
+Waste disposal follows procedure,MAA002-20261118,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-MAA002-20261118-6
+Menu and pricing match brand sheet,MAA002-20261118,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-MAA002-20261118-7
+Pest-control log up to date,MAA002-20261118,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-MAA002-20261118-8
+Cold storage temperature within limits,COK001-20261128,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-COK001-20261128-1
+Hand-wash and hygiene stations stocked,COK001-20261128,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-COK001-20261128-2
+Brand signage and uniforms to standard,COK001-20261128,Brand Standards,6,Partial,false,Partly compliant; follow-up needed.,EV-COK001-20261128-3
+Staff food-safety training records current,COK001-20261128,Staff and Training,5,Pass,false,Checked on site; meets standard.,EV-COK001-20261128-4
+Kitchen equipment calibrated and serviced,COK001-20261128,Equipment,4,,false,,
+Waste disposal follows procedure,COK001-20261128,Hygiene,3,,false,,
+Menu and pricing match brand sheet,COK001-20261128,Brand Standards,2,,false,,
+Pest-control log up to date,COK001-20261128,Food Safety,2,,false,,
+Cold storage temperature within limits,DEL001-20261015,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-DEL001-20261015-1
+Hand-wash and hygiene stations stocked,DEL001-20261015,Hygiene,8,Partial,false,Partly compliant; follow-up needed.,EV-DEL001-20261015-2
+Brand signage and uniforms to standard,DEL001-20261015,Brand Standards,6,Partial,false,Partly compliant; follow-up needed.,EV-DEL001-20261015-3
+Staff food-safety training records current,DEL001-20261015,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-DEL001-20261015-4
+Kitchen equipment calibrated and serviced,DEL001-20261015,Equipment,4,Pass,false,Checked on site; meets standard.,EV-DEL001-20261015-5
+Waste disposal follows procedure,DEL001-20261015,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-DEL001-20261015-6
+Menu and pricing match brand sheet,DEL001-20261015,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL001-20261015-7
+Pest-control log up to date,DEL001-20261015,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL001-20261015-8
+Cold storage temperature within limits,DEL002-20261120,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-DEL002-20261120-1
+Hand-wash and hygiene stations stocked,DEL002-20261120,Hygiene,8,Partial,false,Partly compliant; follow-up needed.,EV-DEL002-20261120-2
+Brand signage and uniforms to standard,DEL002-20261120,Brand Standards,6,Partial,false,Partly compliant; follow-up needed.,EV-DEL002-20261120-3
+Staff food-safety training records current,DEL002-20261120,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-DEL002-20261120-4
+Kitchen equipment calibrated and serviced,DEL002-20261120,Equipment,4,Partial,false,Partly compliant; follow-up needed.,EV-DEL002-20261120-5
+Waste disposal follows procedure,DEL002-20261120,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-DEL002-20261120-6
+Menu and pricing match brand sheet,DEL002-20261120,Brand Standards,2,Pass,false,Checked on site; meets standard.,EV-DEL002-20261120-7
+Pest-control log up to date,DEL002-20261120,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL002-20261120-8
+Cold storage temperature within limits,DEL003-20261105,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-DEL003-20261105-1
+Hand-wash and hygiene stations stocked,DEL003-20261105,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-DEL003-20261105-2
+Brand signage and uniforms to standard,DEL003-20261105,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-DEL003-20261105-3
+Staff food-safety training records current,DEL003-20261105,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-DEL003-20261105-4
+Kitchen equipment calibrated and serviced,DEL003-20261105,Equipment,4,Pass,false,Checked on site; meets standard.,EV-DEL003-20261105-5
+Waste disposal follows procedure,DEL003-20261105,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-DEL003-20261105-6
+Menu and pricing match brand sheet,DEL003-20261105,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL003-20261105-7
+Pest-control log up to date,DEL003-20261105,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL003-20261105-8
+Cold storage temperature within limits,DEL004-20261112,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-DEL004-20261112-1
+Hand-wash and hygiene stations stocked,DEL004-20261112,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-DEL004-20261112-2
+Brand signage and uniforms to standard,DEL004-20261112,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-DEL004-20261112-3
+Staff food-safety training records current,DEL004-20261112,Staff and Training,5,Pass,false,Checked on site; meets standard.,EV-DEL004-20261112-4
+Kitchen equipment calibrated and serviced,DEL004-20261112,Equipment,4,Pass,false,Checked on site; meets standard.,EV-DEL004-20261112-5
+Waste disposal follows procedure,DEL004-20261112,Hygiene,3,Pass,false,Checked on site; meets standard.,EV-DEL004-20261112-6
+Menu and pricing match brand sheet,DEL004-20261112,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL004-20261112-7
+Pest-control log up to date,DEL004-20261112,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL004-20261112-8
+Cold storage temperature within limits,DEL005-20261114,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-DEL005-20261114-1
+Hand-wash and hygiene stations stocked,DEL005-20261114,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-DEL005-20261114-2
+Brand signage and uniforms to standard,DEL005-20261114,Brand Standards,6,Partial,false,Partly compliant; follow-up needed.,EV-DEL005-20261114-3
+Staff food-safety training records current,DEL005-20261114,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-DEL005-20261114-4
+Kitchen equipment calibrated and serviced,DEL005-20261114,Equipment,4,Partial,false,Partly compliant; follow-up needed.,EV-DEL005-20261114-5
+Waste disposal follows procedure,DEL005-20261114,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-DEL005-20261114-6
+Menu and pricing match brand sheet,DEL005-20261114,Brand Standards,2,Pass,false,Checked on site; meets standard.,EV-DEL005-20261114-7
+Pest-control log up to date,DEL005-20261114,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL005-20261114-8
+Cold storage temperature within limits,DEL006-20261109,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-DEL006-20261109-1
+Hand-wash and hygiene stations stocked,DEL006-20261109,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-DEL006-20261109-2
+Brand signage and uniforms to standard,DEL006-20261109,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-DEL006-20261109-3
+Staff food-safety training records current,DEL006-20261109,Staff and Training,5,Partial,false,Partly compliant; follow-up needed.,EV-DEL006-20261109-4
+Kitchen equipment calibrated and serviced,DEL006-20261109,Equipment,4,Partial,false,Partly compliant; follow-up needed.,EV-DEL006-20261109-5
+Waste disposal follows procedure,DEL006-20261109,Hygiene,3,Partial,false,Partly compliant; follow-up needed.,EV-DEL006-20261109-6
+Menu and pricing match brand sheet,DEL006-20261109,Brand Standards,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL006-20261109-7
+Pest-control log up to date,DEL006-20261109,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-DEL006-20261109-8
+Cold storage temperature within limits,GGN001-20261210,Food Safety,10,,true,,
+Hand-wash and hygiene stations stocked,GGN001-20261210,Hygiene,8,,false,,
+Brand signage and uniforms to standard,GGN001-20261210,Brand Standards,6,,false,,
+Staff food-safety training records current,GGN001-20261210,Staff and Training,5,,false,,
+Kitchen equipment calibrated and serviced,GGN001-20261210,Equipment,4,,false,,
+Waste disposal follows procedure,GGN001-20261210,Hygiene,3,,false,,
+Menu and pricing match brand sheet,GGN001-20261210,Brand Standards,2,,false,,
+Pest-control log up to date,GGN001-20261210,Food Safety,2,,false,,
+Cold storage temperature within limits,JAI001-20261008,Food Safety,10,Fail,true,Not compliant at time of audit.,EV-JAI001-20261008-1
+Hand-wash and hygiene stations stocked,JAI001-20261008,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-JAI001-20261008-2
+Brand signage and uniforms to standard,JAI001-20261008,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-JAI001-20261008-3
+Staff food-safety training records current,JAI001-20261008,Staff and Training,5,Pass,false,Checked on site; meets standard.,EV-JAI001-20261008-4
+Kitchen equipment calibrated and serviced,JAI001-20261008,Equipment,4,Pass,false,Checked on site; meets standard.,EV-JAI001-20261008-5
+Waste disposal follows procedure,JAI001-20261008,Hygiene,3,Pass,false,Checked on site; meets standard.,EV-JAI001-20261008-6
+Menu and pricing match brand sheet,JAI001-20261008,Brand Standards,2,Pass,false,Checked on site; meets standard.,EV-JAI001-20261008-7
+Pest-control log up to date,JAI001-20261008,Food Safety,2,Partial,false,Partly compliant; follow-up needed.,EV-JAI001-20261008-8
+Cold storage temperature within limits,JAI002-20261130,Food Safety,10,Pass,true,Checked on site; meets standard.,EV-JAI002-20261130-1
+Hand-wash and hygiene stations stocked,JAI002-20261130,Hygiene,8,Pass,false,Checked on site; meets standard.,EV-JAI002-20261130-2
+Brand signage and uniforms to standard,JAI002-20261130,Brand Standards,6,Pass,false,Checked on site; meets standard.,EV-JAI002-20261130-3
+Staff food-safety training records current,JAI002-20261130,Staff and Training,5,,false,,
+Kitchen equipment calibrated and serviced,JAI002-20261130,Equipment,4,,false,,
+Waste disposal follows procedure,JAI002-20261130,Hygiene,3,,false,,
+Menu and pricing match brand sheet,JAI002-20261130,Brand Standards,2,,false,,
+Pest-control log up to date,JAI002-20261130,Food Safety,2,,false,,

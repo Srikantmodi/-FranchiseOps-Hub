@@ -53,3 +53,7 @@ node_modules/
 *.log
 .DS_Store
 **/*.env
+
+scripts/data/out/
+scripts/data/out-cli/
+scripts/data/logs/
