@@ -22,4 +22,11 @@ public inherited sharing class CureNoticeSelector {
                 FROM Cure_Notice__c
                 WHERE Resolution_Status__c = :openStatus AND Severity__c IN :severities AND Outlet__r.Franchisee__c IN :accountIds WITH SYSTEM_MODE];
     }
+
+    /** User mode: the latest notices of one outlet. */
+    public static List<Cure_Notice__c> selectByOutletUser(Id outletId, Integer maxRows) {
+        return [SELECT Id, Reason__c, Severity__c, Resolution_Status__c, Fix_Deadline__c
+                FROM Cure_Notice__c WHERE Outlet__c = :outletId
+                WITH USER_MODE ORDER BY CreatedDate DESC LIMIT :maxRows];
+    }
 }

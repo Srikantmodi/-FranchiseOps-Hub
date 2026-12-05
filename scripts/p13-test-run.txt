@@ -1,0 +1,129 @@
+=== Test Results
+TEST NAME                                                                                                OUTCOME  MESSAGE  RUNTIME (MS)
+-------------------------------------------------------------------------------------------------------  -------  -------  ------------
+RoyaltyCalculatorServiceTest.aStatusBeyondDraftIsNotMovedBackwards                                       Pass              834         
+RoyaltyCalculatorServiceTest.aSyncedStatementIsLeftAlone                                                 Pass              338         
+RoyaltyCalculatorServiceTest.changingGrossRecalculates                                                   Pass              447         
+RoyaltyCalculatorServiceTest.noActiveAgreementIsRejected                                                 Pass              276         
+RoyaltyCalculatorServiceTest.threePlansProduceTheMasterFiguresS5                                         Pass              1197        
+RoyaltyCalculatorServiceTest.twoHundredStatementsStayInsideTheLimits                                     Pass              1069        
+ComplianceSettingsTest.defaultRecordHasTheConfiguredValues                                               Pass              35          
+ComplianceSettingsTest.penaltyTiersHonourTheGracePeriodAndTheEdges                                       Pass              17          
+ComplianceSettingsTest.planRulesAreFoundByCode                                                           Pass              13          
+ComplianceSettingsTest.slabsAreSortedBySequence                                                          Pass              12          
+ExpansionBlockServiceTest.aStandardNoticeDoesNotBlock                                                    Pass              1554        
+ExpansionBlockServiceTest.aStatementOverdueSixtyDaysBlocksAndPaymentClears                               Pass              906         
+ExpansionBlockServiceTest.detailsExplainTheBlock                                                         Pass              407         
+ExpansionBlockServiceTest.nothingToDoIsHarmless                                                          Pass              3           
+ExpansionBlockServiceTest.onlyFranchiseesWhoseBlockChangedAreUpdated                                     Pass              1236        
+ExpansionBlockServiceTest.openCriticalNoticeBlocksAndResolvingClears                                     Pass              767         
+ExpansionBlockServiceTest.severityAndOutletChangesRecalculateBothFranchisees                             Pass              874         
+TerritoryCapacityServiceTest.aFullZoneRejectsAMoveIntoIt                                                 Pass              999         
+TerritoryCapacityServiceTest.blockedFranchiseeCannotReachTerritoryApproved                               Pass              164         
+TerritoryCapacityServiceTest.claimIgnoresAZoneThatNoLongerExists                                         Pass              1160        
+TerritoryCapacityServiceTest.claimWithNothingToDoIsHarmless                                              Pass              3           
+TerritoryCapacityServiceTest.leavingASlotHoldingStatusReleasesTheSlot                                    Pass              504         
+TerritoryCapacityServiceTest.movingAnOutletToAnotherZoneMovesTheSlot                                     Pass              338         
+TerritoryCapacityServiceTest.recalculateAllRepairsCountersAfterABypassedLoad                             Pass              365         
+TerritoryCapacityServiceTest.remainingSlotsReadsTheCounter                                               Pass              226         
+TerritoryCapacityServiceTest.siteAppliedDoesNotHoldASlot                                                 Pass              162         
+TerritoryCapacityServiceTest.twoHundredOutletsEnterAZoneWithFiftySlots                                   Pass              495         
+RoyaltyStrategiesTest.everyConfiguredPlanPointsAtARealStrategy                                           Pass              115         
+RoyaltyStrategiesTest.flatMasterScenarioS5                                                               Pass              17          
+RoyaltyStrategiesTest.flatPlanWithoutBaseRateIsAnError                                                   Pass              4           
+RoyaltyStrategiesTest.minimumGuaranteeAppliesWhenTheGuaranteeIsLarger                                    Pass              6           
+RoyaltyStrategiesTest.minimumGuaranteeWithoutAGuaranteeIsAnError                                         Pass              5           
+RoyaltyStrategiesTest.minimumGuaranteeWithoutBaseRateIsAnError                                           Pass              5           
+RoyaltyStrategiesTest.roundingIsHalfUp                                                                   Pass              6           
+RoyaltyStrategiesTest.slabBoundaries                                                                     Pass              7           
+RoyaltyStrategiesTest.slabMasterScenarioS5                                                               Pass              5           
+OverdueRoyaltyBatchTest.aPaidStatementIsNotInScopeAndStaysAtZero                                         Pass              933         
+OverdueRoyaltyBatchTest.endToEndRunWritesTheSummaryLogAndBlocksTheFranchisee                             Pass              1017        
+OverdueRoyaltyBatchTest.masterScenarioS6                                                                 Pass              491         
+OverdueRoyaltyBatchTest.missingPrincipalAmountsAreTreatedAsZero                                          Pass              5           
+OverdueRoyaltyBatchTest.rerunningNeverCompoundsAndKeepsOnePenaltyNote                                    Pass              479         
+OverdueRoyaltyBatchTest.schedulerCreatesOneDailyJobEvenWhenCalledTwice                                   Pass              368         
+OverdueRoyaltyBatchTest.tiersAndGracePeriod                                                              Pass              830         
+OverdueRoyaltyBatchTest.twoHundredStatementsInOneScope                                                   Pass              2993        
+FranchiseAgreementTriggerHandlerTest.aDraftIsAllowedButCannotBeActivatedWhileAnotherIsActive             Pass              815         
+FranchiseAgreementTriggerHandlerTest.aSecondActiveAgreementForTheSameOutletIsRejected                    Pass              462         
+FranchiseAgreementTriggerHandlerTest.fiftyOutletsWithOneAgreementEachAllSucceed                          Pass              519         
+FranchiseAgreementTriggerHandlerTest.regionIsStampedFromTheOutletsZone                                   Pass              330         
+FranchiseAgreementTriggerHandlerTest.twoActiveAgreementsForOneOutletInTheSameSaveAreCaught               Pass              353         
+TriggerHandlerTest.bypassCanBeSwitchedOnAndOff                                                           Pass              66          
+TriggerHandlerTest.interfaceIsImplemented                                                                Pass              11          
+TriggerHandlerTest.recursionGuardSkipsIdenticalReentryButNotRealChanges                                  Pass              316         
+TriggerHandlerTest.runOutsideATriggerThrows                                                              Pass              11          
+ErrorLogServiceTest.infoRowsAreMarkedResolved                                                            Pass              86          
+ErrorLogServiceTest.logAllInsertsEveryRowAndToleratesAnEmptyList                                         Pass              33          
+ErrorLogServiceTest.logExceptionKeepsTypeMessageAndStackTrace                                            Pass              36          
+ErrorLogServiceTest.logWritesOneRowWithAllFields                                                         Pass              35          
+ErrorLogServiceTest.veryLongMessagesAreTruncated                                                         Pass              36          
+SelectorsTest.agreementSelectorReturnsOnlyActive                                                         Pass              587         
+SelectorsTest.auditSelectorReadsShareRowsAndAudits                                                       Pass              2600        
+SelectorsTest.franchiseeSelectorFindsFranchisees                                                         Pass              162         
+SelectorsTest.noticeSelectorSeparatesBlockingFromStandard                                                Pass              970         
+SelectorsTest.outletSelectorCountsSlotHoldersAndActiveOutlets                                            Pass              578         
+SelectorsTest.statementSelectorFindsOverdueStatements                                                    Pass              657         
+SelectorsTest.zoneSelectorReadsAndLocks                                                                  Pass              79          
+RoyaltyStatementTriggerHandlerTest.aPenaltyChangeDoesNotTriggerTheBlockRecalculation                     Pass              1012        
+RoyaltyStatementTriggerHandlerTest.payingAnOverdueStatementLiftsTheBlockWithoutAnyExplicitRecalculation  Pass              2097        
+EventPublisherTest.emptyOrNullInputPublishesNothing                                                      Pass              29          
+EventPublisherTest.publishesManyEventsInOneCall                                                          Pass              236         
+EventPublisherTest.publishesOneEventCarryingOnlyIds                                                      Pass              102         
+
+
+=== Apex Code Coverage by Class
+CLASSES                           PERCENT  UNCOVERED LINES   
+--------------------------------  -------  ------------------
+FranchiseOutletSelector           100%                       
+CureNoticeSelector                100%                       
+FranchiseAgreementSelector        100%                       
+TerritoryZoneSelector             100%                       
+EventPublisher                    93%      44,45             
+ErrorLogService                   100%                       
+TriggerHandler                    89%      71,72,73,74       
+StoreAuditSelector                100%                       
+FranchiseConstants                100%                       
+RoyaltyStatementSelector          100%                       
+ComplianceSettings                92%      15,46,47          
+FranchiseeSelector                100%                       
+TerritoryCapacityService          90%      43,44,45,47,64,...
+CureNoticeTriggerHandler          100%                       
+ExpansionBlockService             94%      24,66,73,79,95,...
+FranchiseAgreementTriggerHandler  97%      33                
+FranchiseOutletTriggerHandler     94%      59,108,109,110,112
+FranchiseOutletTrigger            100%                       
+FranchiseAgreementTrigger         100%                       
+CureNoticeTrigger                 100%                       
+FlatRoyaltyStrategy               100%                       
+RoyaltyResult                     0%                         
+OverdueRoyaltyBatch               90%      64,65,66,67,68,...
+RoyaltyStrategyBase               100%                       
+RoyaltyContext                    100%                       
+RoyaltyCalculatorService          90%      37,56,57,70,74    
+MinGuaranteeRoyaltyStrategy       100%                       
+VolumeSlabRoyaltyStrategy         95%      10                
+OverdueRoyaltyBatchScheduler      100%                       
+RoyaltyStatementTriggerHandler    100%                       
+RoyaltyStatementTrigger           100%                       
+
+
+
+
+=== Test Summary
+NAME                 VALUE                                      
+-------------------  -------------------------------------------
+Outcome              Passed                                     
+Tests Ran            70                                         
+Pass Rate            100%                                       
+Fail Rate            0%                                         
+Skip Rate            0%                                         
+Test Run Id          707g700001GlIuX                            
+Test Setup Time      0 ms                                       
+Test Execution Time  33905 ms                                   
+Test Total Time      33905 ms                                   
+Org Id               <redacted-org-id>                         
+Username             <redacted-username>
+Org Wide Coverage    93%                                        
+

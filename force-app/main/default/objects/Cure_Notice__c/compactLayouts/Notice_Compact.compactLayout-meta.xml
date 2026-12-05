@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Notice_Compact</fullName>
+    <fields>Name</fields>
+    <fields>Severity__c</fields>
+    <fields>Reason__c</fields>
+    <fields>Resolved_On__c</fields>
+    <label>Notice Compact</label>
+</CompactLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_10_Amount_Ceiling</fullName>
+    <active>true</active>
+    <description>BR-18: the waiver cannot exceed the statement&apos;s royalty plus late penalty.</description>
+    <errorConditionFormula>Requested_Amount__c &gt;
+  BLANKVALUE(Royalty_Statement__r.Calculated_Royalty__c, 0) +
+  BLANKVALUE(Royalty_Statement__r.Late_Penalty__c, 0)</errorConditionFormula>
+    <errorDisplayField>Requested_Amount__c</errorDisplayField>
+    <errorMessage>VR-10: The requested amount cannot be more than the statement&apos;s Calculated Royalty plus Late Penalty.</errorMessage>
+</ValidationRule>

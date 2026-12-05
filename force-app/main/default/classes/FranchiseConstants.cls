@@ -27,6 +27,11 @@ public with sharing class FranchiseConstants {
     public static final String STATEMENT_DRAFT = 'Draft';
     public static final String STATEMENT_CALCULATED = 'Calculated';
     public static final String ERP_SYNCED = 'Synced';
+    public static final String ERP_NOT_SYNCED = 'Not Synced';
+    public static final String ERP_QUEUED = 'Queued';
+    public static final String ERP_FAILED = 'Failed';
+    public static final String STATEMENT_INVOICED = 'Invoiced';
+    public static final String WAIVER_PENDING = 'Pending Approval';
 
     // Cure_Notice__c
     public static final String NOTICE_OPEN = 'Open';
@@ -43,9 +48,10 @@ public with sharing class FranchiseConstants {
 
     public static final String AUDIT_LOCKED = 'Locked';
 
-    // Outlet_Compliance_Updated__e.Event_Type__c
+    // Outlet_Compliance_Updated__e.Event_Type_c__c
     public static final String EVENT_TERRITORY_CHANGED = 'TERRITORY_CHANGED';
     public static final String EVENT_EXPANSION_BLOCK_CHANGED = 'EXPANSION_BLOCK_CHANGED';
+    public static final String EVENT_ROYALTY_SYNCED = 'ROYALTY_SYNCED';
 
     // Error_Integration_Log__c
     public static final String SOURCE_FLOW = 'Flow';

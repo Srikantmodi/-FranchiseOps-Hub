@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Integration users and data resets only. Skips validation rules, flows and triggers that check it</description>
+    <isLicensed>false</isLicensed>
+    <label>Bypass Automation</label>
+</CustomPermission>

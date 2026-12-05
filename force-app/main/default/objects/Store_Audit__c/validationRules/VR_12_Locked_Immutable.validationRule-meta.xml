@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_12_Locked_Immutable</fullName>
+    <active>true</active>
+    <description>BR-20: a locked audit cannot be changed without the reopen permission.</description>
+    <errorConditionFormula>AND(
+  NOT(ISNEW()),
+  NOT($Permission.Bypass_Automation),
+  NOT($Permission.Can_Reopen_Audit),
+  ISPICKVAL(PRIORVALUE(Audit_Status__c), &apos;Locked&apos;)
+)</errorConditionFormula>
+    <errorMessage>VR-12: This audit is Locked and cannot be changed. Only a user with the Can Reopen Audit permission can reopen it.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>SR_05_Statement_North_Managers</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>SR-05 Statement North Managers</label>
+        <sharedTo>
+            <group>North_Managers_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Region__c</field>
+            <operation>equals</operation>
+            <value>north</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>SR_06_Statement_South_Managers</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>SR-06 Statement South Managers</label>
+        <sharedTo>
+            <group>South_Managers_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Region__c</field>
+            <operation>equals</operation>
+            <value>South</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>SR_07_Audit_North_Managers</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>SR-07 Audit North Managers</label>
+        <sharedTo>
+            <group>North_Managers_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Region__c</field>
+            <operation>equals</operation>
+            <value>North</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>SR_08_Audit_South_Managers</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>SR-08 Audit South Managers</label>
+        <sharedTo>
+            <group>South_Managers_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Region__c</field>
+            <operation>equals</operation>
+            <value>South</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

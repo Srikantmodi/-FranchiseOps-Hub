@@ -1,0 +1,6 @@
+.modal-content {
+    min-height: 12rem;
+}
+.table-scroll {
+    overflow-x: auto;
+}

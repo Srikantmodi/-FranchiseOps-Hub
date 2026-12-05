@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customPermissions>
+        <enabled>true</enabled>
+        <name>Can_Correct_Synced_Statement</name>
+    </customPermissions>
+    <customPermissions>
+        <enabled>true</enabled>
+        <name>Can_Reopen_Audit</name>
+    </customPermissions>
+    <description>VP only. Reopen locked audits and correct synced statements</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>PS VP Controls</label>
+</PermissionSet>

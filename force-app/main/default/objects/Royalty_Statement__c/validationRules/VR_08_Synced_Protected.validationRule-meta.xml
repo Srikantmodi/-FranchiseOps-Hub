@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_08_Synced_Protected</fullName>
+    <active>true</active>
+    <description>BR-17: a statement already synced to the ERP cannot have its gross sales changed without the correction permission.</description>
+    <errorConditionFormula>AND(
+  NOT(ISNEW()),
+  NOT($Permission.Can_Correct_Synced_Statement),
+  ISPICKVAL(PRIORVALUE(ERP_Sync_Status__c), &apos;Synced&apos;),
+  ISCHANGED(Gross_Sales__c)
+)</errorConditionFormula>
+    <errorMessage>VR-08: This statement is already synced to the ERP. Gross Sales can be changed only by a user with the Can Correct Synced Statement permission.</errorMessage>
+</ValidationRule>

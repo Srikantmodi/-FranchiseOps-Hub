@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Auditor: audits, checklist items, owned notices; no commercial data</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>PSG Field Auditor</label>
+    <permissionSets>PS_Audit_Execution</permissionSets>
+    <permissionSets>PS_Console_Access</permissionSets>
+    <permissionSets>PS_Core_Read</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

@@ -1,0 +1,68 @@
+<template>
+    <lightning-modal-header label={headerLabel}></lightning-modal-header>
+    <lightning-modal-body>
+        <div class="slds-is-relative modal-content">
+            <template lwc:if={showSpinner}>
+                <lightning-spinner alternative-text="Working" size="medium"></lightning-spinner>
+            </template>
+
+            <template lwc:if={error}>
+                <div class="slds-text-color_error slds-p-around_small" role="alert">
+                    <template for:each={errorMessages} for:item="message">
+                        <p key={message}>{message}</p>
+                    </template>
+                </div>
+            </template>
+
+            <template lwc:if={detail}>
+                <p class="slds-text-title slds-m-bottom_small">
+                    {detail.franchisee} &middot; Zone: {detail.zone} &middot; Status: {detail.status}
+                </p>
+
+                <template lwc:if={eligibilityMessage}>
+                    <div class={eligibilityClass} role="status" aria-live="polite">{eligibilityMessage}</div>
+                </template>
+
+                <h3 class="slds-text-heading_small slds-m-top_medium">Latest audits</h3>
+                <template lwc:if={detail.canSeeAudits}>
+                    <template lwc:if={hasAudits}>
+                        <div class="table-scroll">
+                            <lightning-datatable key-field="id" data={detail.audits} columns={auditColumns}
+                                                 hide-checkbox-column></lightning-datatable>
+                        </div>
+                    </template>
+                    <template lwc:else><p class="slds-text-color_weak">No audits for this outlet.</p></template>
+                </template>
+                <template lwc:else><p class="slds-text-color_weak">Not available for your access.</p></template>
+
+                <h3 class="slds-text-heading_small slds-m-top_medium">Cure notices</h3>
+                <template lwc:if={detail.canSeeNotices}>
+                    <template lwc:if={hasNotices}>
+                        <div class="table-scroll">
+                            <lightning-datatable key-field="id" data={detail.notices} columns={noticeColumns}
+                                                 hide-checkbox-column></lightning-datatable>
+                        </div>
+                    </template>
+                    <template lwc:else><p class="slds-text-color_weak">No cure notices for this outlet.</p></template>
+                </template>
+                <template lwc:else><p class="slds-text-color_weak">Not available for your access.</p></template>
+
+                <h3 class="slds-text-heading_small slds-m-top_medium">Last three statements</h3>
+                <template lwc:if={detail.canSeeStatements}>
+                    <template lwc:if={hasStatements}>
+                        <div class="table-scroll">
+                            <lightning-datatable key-field="id" data={statementRows} columns={statementColumns}
+                                                 hide-checkbox-column onrowaction={handleStatementAction}></lightning-datatable>
+                        </div>
+                    </template>
+                    <template lwc:else><p class="slds-text-color_weak">No statements for this outlet.</p></template>
+                </template>
+                <template lwc:else><p class="slds-text-color_weak">Not available for your access.</p></template>
+            </template>
+        </div>
+    </lightning-modal-body>
+    <lightning-modal-footer>
+        <lightning-button label="Recheck eligibility" onclick={handleRecheck} disabled={isBusy} class="slds-m-right_x-small"></lightning-button>
+        <lightning-button variant="brand" label="Close" onclick={handleClose}></lightning-button>
+    </lightning-modal-footer>
+</template>

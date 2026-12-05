@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_02_Expansion_Block</fullName>
+    <active>true</active>
+    <description>BR-04: no outlet may move to Territory Approved while its franchisee is blocked.</description>
+    <errorConditionFormula>AND(
+  NOT($Permission.Bypass_Automation),
+  OR(ISNEW(), ISCHANGED(Status__c)),
+  ISPICKVAL(Status__c, &apos;Territory Approved&apos;),
+  Franchisee__r.Expansion_Blocked__c
+)</errorConditionFormula>
+    <errorMessage>VR-02: This franchisee group is blocked from expansion. See the Expansion Block Reason on the Franchisee record.</errorMessage>
+</ValidationRule>

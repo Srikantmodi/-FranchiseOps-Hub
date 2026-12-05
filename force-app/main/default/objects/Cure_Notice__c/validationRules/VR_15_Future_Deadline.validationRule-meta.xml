@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_15_Future_Deadline</fullName>
+    <active>true</active>
+    <description>A new notice must have a deadline in the future.</description>
+    <errorConditionFormula>AND(
+  NOT($Permission.Bypass_Automation),
+  ISNEW(),
+  Fix_Deadline__c &lt; NOW()
+)</errorConditionFormula>
+    <errorDisplayField>Fix_Deadline__c</errorDisplayField>
+    <errorMessage>VR-15: The Fix Deadline must be in the future.</errorMessage>
+</ValidationRule>

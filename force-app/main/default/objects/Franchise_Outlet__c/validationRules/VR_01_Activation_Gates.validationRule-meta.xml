@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_01_Activation_Gates</fullName>
+    <active>true</active>
+    <description>BR-06: an outlet may become Active only when the licence is verified, the fee is paid and the licence expiry is in the future.</description>
+    <errorConditionFormula>AND(
+  NOT($Permission.Bypass_Automation),
+  OR(ISNEW(), ISCHANGED(Status__c)),
+  ISPICKVAL(Status__c, &apos;Active&apos;),
+  OR(
+    NOT(License_Verified__c),
+    NOT(Franchise_Fee_Paid__c),
+    ISBLANK(Regulatory_License_Expiry__c),
+    Regulatory_License_Expiry__c &lt;= TODAY()
+  )
+)</errorConditionFormula>
+    <errorMessage>VR-01: An outlet can become Active only when the licence is verified, the franchise fee is paid and the licence expiry date is in the future.</errorMessage>
+</ValidationRule>

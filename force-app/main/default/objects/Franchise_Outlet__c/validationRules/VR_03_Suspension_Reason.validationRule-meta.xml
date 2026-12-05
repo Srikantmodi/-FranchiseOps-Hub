@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_03_Suspension_Reason</fullName>
+    <active>true</active>
+    <description>A suspended outlet needs a reason.</description>
+    <errorConditionFormula>AND(
+  ISPICKVAL(Status__c, &apos;Suspended&apos;),
+  ISPICKVAL(Suspension_Reason__c, &apos;&apos;)
+)</errorConditionFormula>
+    <errorDisplayField>Suspension_Reason__c</errorDisplayField>
+    <errorMessage>VR-03: Choose a Suspension Reason when the status is Suspended.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_06_Month_Key</fullName>
+    <active>true</active>
+    <description>Billing month must be the first day of the month, so the period key is consistent.</description>
+    <errorConditionFormula>AND(
+  NOT(ISBLANK(Billing_Month__c)),
+  DAY(Billing_Month__c) &lt;&gt; 1
+)</errorConditionFormula>
+    <errorDisplayField>Billing_Month__c</errorDisplayField>
+    <errorMessage>VR-06: Billing Month must be the first day of the month, for example 01/11/2026.</errorMessage>
+</ValidationRule>

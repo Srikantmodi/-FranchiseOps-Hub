@@ -86,6 +86,15 @@ private class SelectorsTest {
         System.assertEquals(1, overdue.size());
         System.assertEquals('SEL501', overdue[0].Outlet__r.Outlet_Code__c);
 
+        List<Royalty_Statement__c> syncRows = RoyaltyStatementSelector.selectForSyncSystem(
+            new Set<Id>{ old.Id, recent.Id }
+        );
+        System.assertEquals(2, syncRows.size());
+        System.assertEquals('SEL501', syncRows[0].Outlet__r.Outlet_Code__c);
+        System.assertEquals(
+            0,
+            RoyaltyStatementSelector.countPendingWaiversSystem(new Set<Id>()).size()
+        );
         System.assert(RoyaltyStatementSelector.queryLocatorOverdueSystem().getQuery().contains('Outstanding__c'));
     }
     @IsTest

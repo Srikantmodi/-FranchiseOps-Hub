@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Finance: agreements, statements, waiver review</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>PSG Finance Controller</label>
+    <permissionSets>PS_Console_Access</permissionSets>
+    <permissionSets>PS_Core_Read</permissionSets>
+    <permissionSets>PS_Royalty_Finance</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

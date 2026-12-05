@@ -1,0 +1,63 @@
+<template>
+    <lightning-card title="FranchiseOps Console" icon-name="standard:work_order">
+        <div slot="actions" class="slds-text-body_small" role="status" aria-live="polite">
+            <lightning-badge label={liveLabel}></lightning-badge>
+        </div>
+
+        <c-franchise-filter-bar onfilterchange={handleFilterChange}></c-franchise-filter-bar>
+
+        <!-- KPI cards: four across on a desktop, two on a tablet, one on a phone -->
+        <div class="slds-grid slds-wrap slds-gutters_small slds-p-horizontal_small slds-m-bottom_small">
+            <template for:each={kpiCards} for:item="card">
+                <div key={card.key} class="slds-col slds-size_1-of-1 slds-small-size_1-of-2 slds-large-size_1-of-4 slds-m-bottom_small">
+                    <div class="slds-box slds-box_small kpi-card" role="group" aria-label={card.label}>
+                        <p class="slds-text-title">{card.label}</p>
+                        <template lwc:if={card.available}>
+                            <template lwc:if={card.isMoney}>
+                                <p class="kpi-value">
+                                    <lightning-formatted-number value={card.value} format-style="currency" currency-code="INR"
+                                                                maximum-fraction-digits="0"></lightning-formatted-number>
+                                </p>
+                            </template>
+                            <template lwc:else><p class="kpi-value">{card.value}</p></template>
+                        </template>
+                        <template lwc:else><p class="kpi-unavailable">Not available</p></template>
+                    </div>
+                </div>
+            </template>
+        </div>
+
+        <div class="slds-p-horizontal_small slds-is-relative">
+            <template lwc:if={isLoading}>
+                <lightning-spinner alternative-text="Loading outlets" size="medium"></lightning-spinner>
+            </template>
+
+            <template lwc:if={error}>
+                <div class="slds-box slds-theme_error" role="alert">
+                    <p class="slds-text-heading_small">The console could not load.</p>
+                    <template for:each={errorMessages} for:item="message">
+                        <p key={message}>{message}</p>
+                    </template>
+                </div>
+            </template>
+
+            <template lwc:if={data}>
+                <p class="slds-text-body_small slds-m-bottom_x-small" role="status" aria-live="polite">{countLabel}</p>
+                <template lwc:if={hasRows}>
+                    <div class="table-scroll">
+                        <lightning-datatable key-field="outletId" data={sortedRows} columns={columns}
+                                             sorted-by={sortedBy} sorted-direction={sortedDirection}
+                                             onsort={handleSort} onrowaction={handleRowAction}
+                                             hide-checkbox-column></lightning-datatable>
+                    </div>
+                </template>
+                <template lwc:else>
+                    <div class="slds-illustration slds-illustration_small slds-p-around_large slds-text-align_center">
+                        <p class="slds-text-heading_small">No outlets match these filters.</p>
+                        <p class="slds-text-color_weak">Clear a filter, or you may not have access to any outlet that fits.</p>
+                    </div>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

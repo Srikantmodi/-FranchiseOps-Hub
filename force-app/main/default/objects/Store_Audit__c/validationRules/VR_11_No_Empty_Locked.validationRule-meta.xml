@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_11_No_Empty_Locked</fullName>
+    <active>true</active>
+    <description>BR-20: an audit cannot be locked with zero checklist items.</description>
+    <errorConditionFormula>AND(
+  NOT($Permission.Bypass_Automation),
+  ISPICKVAL(Audit_Status__c, &apos;Locked&apos;),
+  Checklist_Item_Count__c = 0
+)</errorConditionFormula>
+    <errorDisplayField>Audit_Status__c</errorDisplayField>
+    <errorMessage>VR-11: An audit cannot be Locked until it has at least one checklist item.</errorMessage>
+</ValidationRule>

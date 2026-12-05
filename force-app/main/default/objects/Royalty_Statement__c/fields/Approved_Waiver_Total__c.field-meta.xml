@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approved_Waiver_Total__c</fullName>
+    <label>Approved Waiver Total</label>
+    <summarizedField>Royalty_Waiver__c.Requested_Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>Royalty_Waiver__c.Status__c</field>
+        <operation>equals</operation>
+        <value>Approved</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Royalty_Waiver__c.Royalty_Statement__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

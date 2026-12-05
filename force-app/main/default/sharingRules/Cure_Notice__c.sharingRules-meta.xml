@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>SR_09_Notice_North_Managers</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>SR-09 Notice North Managers</label>
+        <sharedTo>
+            <group>North_Managers_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Region__c</field>
+            <operation>equals</operation>
+            <value>North</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>SR_10_Notice_South_Managers</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>SR-10 Notice South Managers</label>
+        <sharedTo>
+            <group>South_Managers_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Region__c</field>
+            <operation>equals</operation>
+            <value>South</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>SR_13_Notice_Legal_Default_to_Legal</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>SR-13 Notice Legal Default to Legal</label>
+        <sharedTo>
+            <group>Legal_Compliance_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Severity__c</field>
+            <operation>equals</operation>
+            <value>Legal Default</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

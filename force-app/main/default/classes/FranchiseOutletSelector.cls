@@ -39,4 +39,11 @@ public inherited sharing class FranchiseOutletSelector {
         }
         return counts;
     }
+
+    /** User mode: one outlet with the names the console shows. */
+    public static List<Franchise_Outlet__c> selectDetailUser(Id outletId) {
+        return [SELECT Id, Name, Outlet_Code__c, Status__c, Franchisee__c, Franchisee__r.Name,
+                       Territory_Zone__c, Territory_Zone__r.Name
+                FROM Franchise_Outlet__c WHERE Id = :outletId WITH USER_MODE];
+    }
 }

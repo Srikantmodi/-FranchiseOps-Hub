@@ -1,0 +1,203 @@
+=== Test Results
+TEST NAME                                                                                                OUTCOME  MESSAGE  RUNTIME (MS)
+───────────────────────────────────────────────────────────────────────────────────────────────────────  ───────  ───────  ────────────
+EventPublisherTest.emptyOrNullInputPublishesNothing                                                      Pass              27          
+EventPublisherTest.publishesManyEventsInOneCall                                                          Pass              245         
+EventPublisherTest.publishesOneEventCarryingOnlyIds                                                      Pass              95          
+MyProfilePageControllerTest.testSave                                                                     Pass              314         
+TerritoryCapacityServiceTest.aFullZoneRejectsAMoveIntoIt                                                 Pass              803         
+TerritoryCapacityServiceTest.blockedFranchiseeCannotReachTerritoryApproved                               Pass              216         
+TerritoryCapacityServiceTest.claimIgnoresAZoneThatNoLongerExists                                         Pass              603         
+TerritoryCapacityServiceTest.claimWithNothingToDoIsHarmless                                              Pass              6           
+TerritoryCapacityServiceTest.leavingASlotHoldingStatusReleasesTheSlot                                    Pass              663         
+TerritoryCapacityServiceTest.movingAnOutletToAnotherZoneMovesTheSlot                                     Pass              470         
+TerritoryCapacityServiceTest.recalculateAllRepairsCountersAfterABypassedLoad                             Pass              600         
+TerritoryCapacityServiceTest.remainingSlotsReadsTheCounter                                               Pass              342         
+TerritoryCapacityServiceTest.siteAppliedDoesNotHoldASlot                                                 Pass              236         
+TerritoryCapacityServiceTest.twoHundredOutletsEnterAZoneWithFiftySlots                                   Pass              833         
+RoyaltyStrategiesTest.everyConfiguredPlanPointsAtARealStrategy                                           Pass              84          
+RoyaltyStrategiesTest.flatMasterScenarioS5                                                               Pass              24          
+RoyaltyStrategiesTest.flatPlanWithoutBaseRateIsAnError                                                   Pass              3           
+RoyaltyStrategiesTest.minimumGuaranteeAppliesWhenTheGuaranteeIsLarger                                    Pass              4           
+RoyaltyStrategiesTest.minimumGuaranteeWithoutAGuaranteeIsAnError                                         Pass              3           
+RoyaltyStrategiesTest.minimumGuaranteeWithoutBaseRateIsAnError                                           Pass              3           
+RoyaltyStrategiesTest.roundingIsHalfUp                                                                   Pass              4           
+RoyaltyStrategiesTest.slabBoundaries                                                                     Pass              6           
+RoyaltyStrategiesTest.slabMasterScenarioS5                                                               Pass              4           
+ForgotPasswordControllerTest.testForgotPasswordController                                                Pass              33          
+ChangePasswordControllerTest.testChangePasswordController                                                Pass              131         
+TriggerHandlerTest.bypassCanBeSwitchedOnAndOff                                                           Pass              31          
+TriggerHandlerTest.interfaceIsImplemented                                                                Pass              4           
+TriggerHandlerTest.recursionGuardSkipsIdenticalReentryButNotRealChanges                                  Pass              148         
+TriggerHandlerTest.runOutsideATriggerThrows                                                              Pass              4           
+SiteRegisterControllerTest.testRegistration                                                              Pass              50          
+ErpMockInvoiceApiTest.acceptsAndReplaysInvoicesIdempotently                                              Pass              228         
+ErpMockInvoiceApiTest.validatesApiKeyAndIdempotencyHeader                                                Pass              18          
+ErpMockInvoiceApiTest.validatesInvoiceAndReturnsSimulatedErrors                                          Pass              19          
+RoyaltyStatementTriggerHandlerTest.aPenaltyChangeDoesNotTriggerTheBlockRecalculation                     Pass              1407        
+RoyaltyStatementTriggerHandlerTest.payingAnOverdueStatementLiftsTheBlockWithoutAnyExplicitRecalculation  Pass              774         
+ExpansionBlockServiceTest.aStandardNoticeDoesNotBlock                                                    Pass              1455        
+ExpansionBlockServiceTest.aStatementOverdueSixtyDaysBlocksAndPaymentClears                               Pass              739         
+ExpansionBlockServiceTest.detailsExplainTheBlock                                                         Pass              465         
+ExpansionBlockServiceTest.nothingToDoIsHarmless                                                          Pass              5           
+ExpansionBlockServiceTest.onlyFranchiseesWhoseBlockChangedAreUpdated                                     Pass              1157        
+ExpansionBlockServiceTest.openCriticalNoticeBlocksAndResolvingClears                                     Pass              672         
+ExpansionBlockServiceTest.severityAndOutletChangesRecalculateBothFranchisees                             Pass              996         
+RoyaltyCalculatorServiceTest.aStatusBeyondDraftIsNotMovedBackwards                                       Pass              1755        
+RoyaltyCalculatorServiceTest.aSyncedStatementIsLeftAlone                                                 Pass              415         
+RoyaltyCalculatorServiceTest.changingGrossRecalculates                                                   Pass              542         
+RoyaltyCalculatorServiceTest.noActiveAgreementIsRejected                                                 Pass              338         
+RoyaltyCalculatorServiceTest.threePlansProduceTheMasterFiguresS5                                         Pass              1292        
+RoyaltyCalculatorServiceTest.twoHundredStatementsStayInsideTheLimits                                     Pass              1548        
+OverdueRoyaltyBatchTest.aPaidStatementIsNotInScopeAndStaysAtZero                                         Pass              801         
+OverdueRoyaltyBatchTest.endToEndRunWritesTheSummaryLogAndBlocksTheFranchisee                             Pass              848         
+OverdueRoyaltyBatchTest.masterScenarioS6                                                                 Pass              367         
+OverdueRoyaltyBatchTest.missingPrincipalAmountsAreTreatedAsZero                                          Pass              5           
+OverdueRoyaltyBatchTest.rerunningNeverCompoundsAndKeepsOnePenaltyNote                                    Pass              396         
+OverdueRoyaltyBatchTest.schedulerCreatesOneDailyJobEvenWhenCalledTwice                                   Pass              395         
+OverdueRoyaltyBatchTest.tiersAndGracePeriod                                                              Pass              706         
+OverdueRoyaltyBatchTest.twoHundredStatementsInOneScope                                                   Pass              2397        
+FranchiseOpsConsoleControllerTest.aBrokenFilterGivesAReadableError                                       Pass              17          
+FranchiseOpsConsoleControllerTest.aTextThatLooksLikeSoqlIsJustText                                       Pass              881         
+FranchiseOpsConsoleControllerTest.aUserWithReadAccessButNoSharingSeesNoRows                              Pass              647         
+FranchiseOpsConsoleControllerTest.aUserWithoutAnyAccessGetsAClearMessage                                 Pass              742         
+FranchiseOpsConsoleControllerTest.detailShowsTheLatestThreeStatementsAuditsAndNotices                    Pass              2488        
+FranchiseOpsConsoleControllerTest.filtersNarrowTheRowsAndTheKpis                                         Pass              1253        
+FranchiseOpsConsoleControllerTest.oneHundredFiftyOutletsUseAFewQueries                                   Pass              956         
+FranchiseOpsConsoleControllerTest.recheckEligibilityReusesTheSharedRule                                  Pass              376         
+FranchiseOpsConsoleControllerTest.rowsAndKpisForTheRunningUser                                           Pass              1194        
+FranchiseOpsConsoleControllerTest.syncInvoiceNeedsThePermission                                          Pass              468         
+FranchiseOpsConsoleControllerTest.syncInvoiceQueuesACalculatedStatement                                  Pass              781         
+FranchiseOpsConsoleControllerTest.syncInvoiceRefusesAStatementThatIsNotCalculated                        Pass              496         
+FranchiseOpsConsoleControllerTest.theTableIsCappedAndSaysSo                                              Pass              266         
+ErpSyncServiceTest.aCalculatedStatementIsQueued                                                          Pass              800         
+ErpSyncServiceTest.aPendingWaiverBlocksTheSync                                                           Pass              306         
+ErpSyncServiceTest.aSyncedStatementIsNeverMarkedFailed                                                   Pass              313         
+ErpSyncServiceTest.emptyInputIsHarmless                                                                  Pass              5           
+ErpSyncServiceTest.firstFailureQueuesTheNextAttempt                                                      Pass              407         
+ErpSyncServiceTest.lastFailureMarksFailedLogsAndEmails                                                   Pass              516         
+ErpSyncServiceTest.refusesWhatCannotBeSent                                                               Pass              396         
+FranchiseEligibilityInvocableTest.blockedByACriticalNoticeNamesTheOutlet                                 Pass              1207        
+FranchiseEligibilityInvocableTest.bothReasonsAreListed                                                   Pass              436         
+FranchiseEligibilityInvocableTest.eligibleWhenASlotIsFreeAndNotBlocked                                   Pass              290         
+FranchiseEligibilityInvocableTest.overdueStatementReportsDaysAndBalance                                  Pass              530         
+FranchiseEligibilityInvocableTest.twoHundredRequestsUseAFewQueries                                       Pass              117         
+FranchiseEligibilityInvocableTest.unknownIdsGiveAFriendlyAnswer                                          Pass              1783        
+FranchiseEligibilityInvocableTest.zoneFullIsReported                                                     Pass              267         
+FranchiseAgreementTriggerHandlerTest.aDraftIsAllowedButCannotBeActivatedWhileAnotherIsActive             Pass              511         
+FranchiseAgreementTriggerHandlerTest.aSecondActiveAgreementForTheSameOutletIsRejected                    Pass              234         
+FranchiseAgreementTriggerHandlerTest.fiftyOutletsWithOneAgreementEachAllSucceed                          Pass              527         
+FranchiseAgreementTriggerHandlerTest.regionIsStampedFromTheOutletsZone                                   Pass              224         
+FranchiseAgreementTriggerHandlerTest.twoActiveAgreementsForOneOutletInTheSameSaveAreCaught               Pass              281         
+AuditSharingServiceTest.anAuditorWhoIsAlsoTheOwnerGetsNoRow                                              Pass              727         
+AuditSharingServiceTest.failedShareInsertIsReported                                                      Pass              1429        
+AuditSharingServiceTest.insertGrantsEditToTheAssignedAuditor                                             Pass              280         
+AuditSharingServiceTest.lockingReducesTheAuditorToRead                                                   Pass              480         
+AuditSharingServiceTest.nothingToDoIsHarmless                                                            Pass              3           
+AuditSharingServiceTest.reassigningRemovesThePreviousAuditor                                             Pass              473         
+AuditSharingServiceTest.syncAllReconcilesAudits                                                          Pass              273         
+AuditSharingServiceTest.syncIsIdempotentAndBulkSafe                                                      Pass              651         
+ErrorLogServiceTest.infoRowsAreMarkedResolved                                                            Pass              64          
+ErrorLogServiceTest.logAllInsertsEveryRowAndToleratesAnEmptyList                                         Pass              37          
+ErrorLogServiceTest.logExceptionKeepsTypeMessageAndStackTrace                                            Pass              38          
+ErrorLogServiceTest.logWritesOneRowWithAllFields                                                         Pass              36          
+ErrorLogServiceTest.veryLongMessagesAreTruncated                                                         Pass              40          
+ComplianceSettingsTest.defaultRecordHasTheConfiguredValues                                               Pass              16          
+ComplianceSettingsTest.penaltyTiersHonourTheGracePeriodAndTheEdges                                       Pass              6           
+ComplianceSettingsTest.planRulesAreFoundByCode                                                           Pass              5           
+ComplianceSettingsTest.slabsAreSortedBySequence                                                          Pass              6           
+ErpInvoiceSyncQueueableTest.aBadRequestFailsAtOnceWithoutRetry                                           Pass              651         
+ErpInvoiceSyncQueueableTest.aPartialOutageKeepsTheSuccesses                                              Pass              582         
+ErpInvoiceSyncQueueableTest.aSecondRunSkipsStatementsAlreadySynced                                       Pass              301         
+ErpInvoiceSyncQueueableTest.fortyStatementsUseTwoJobsAndStayInsideTheLimits                              Pass              1164        
+ErpInvoiceSyncQueueableTest.serverErrorOnTheFirstAttemptLogsAndQueuesAnotherAttempt                      Pass              486         
+ErpInvoiceSyncQueueableTest.serverErrorOnTheLastAttemptMarksFailed                                       Pass              412         
+ErpInvoiceSyncQueueableTest.successStampsTheInvoiceAndPublishesEvents                                    Pass              318         
+ErpBillingClientTest.aTimeoutIsRetryable                                                                 Pass              417         
+ErpBillingClientTest.badRequestIsNotRetryable                                                            Pass              403         
+ErpBillingClientTest.payloadFollowsTheContract                                                           Pass              274         
+ErpBillingClientTest.serverErrorIsRetryable                                                              Pass              280         
+ErpBillingClientTest.successReturnsTheInvoiceNumberAndSendsTheIdempotencyKey                             Pass              275         
+SiteLoginControllerTest.testSiteLoginController                                                          Pass              39          
+SelectorsTest.agreementSelectorReturnsOnlyActive                                                         Pass              411         
+SelectorsTest.auditSelectorReadsShareRowsAndAudits                                                       Pass              1664        
+SelectorsTest.franchiseeSelectorFindsFranchisees                                                         Pass              132         
+SelectorsTest.noticeSelectorSeparatesBlockingFromStandard                                                Pass              791         
+SelectorsTest.outletSelectorCountsSlotHoldersAndActiveOutlets                                            Pass              558         
+SelectorsTest.statementSelectorFindsOverdueStatements                                                    Pass              586         
+SelectorsTest.zoneSelectorReadsAndLocks                                                                  Pass              86          
+
+
+=== Apex Code Coverage by Class
+CLASSES                           PERCENT  UNCOVERED LINES        
+────────────────────────────────  ───────  ───────────────────────
+FranchiseOutletSelector           100%                            
+CureNoticeSelector                100%                            
+FranchiseAgreementSelector        100%                            
+TerritoryZoneSelector             100%                            
+EventPublisher                    93%      44,45                  
+ErrorLogService                   100%                            
+TriggerHandler                    89%      71,72,73,74            
+StoreAuditSelector                100%                            
+FranchiseConstants                100%                            
+RoyaltyStatementSelector          93%      46,47                  
+ComplianceSettings                92%      15,46,47               
+FranchiseeSelector                100%                            
+TerritoryCapacityService          90%      43,44,45,47,64,...     
+CureNoticeTriggerHandler          100%                            
+ExpansionBlockService             94%      24,66,73,79,95,...     
+FranchiseAgreementTriggerHandler  97%      33                     
+FranchiseOutletTriggerHandler     94%      59,108,109,110,112     
+FranchiseOutletTrigger            100%                            
+FranchiseAgreementTrigger         100%                            
+CureNoticeTrigger                 100%                            
+FlatRoyaltyStrategy               100%                            
+RoyaltyResult                     0%                              
+OverdueRoyaltyBatch               90%      64,65,66,67,68,...     
+RoyaltyStrategyBase               100%                            
+RoyaltyContext                    100%                            
+RoyaltyCalculatorService          90%      37,56,57,70,74         
+MinGuaranteeRoyaltyStrategy       100%                            
+VolumeSlabRoyaltyStrategy         95%      10                     
+OverdueRoyaltyBatchScheduler      100%                            
+RoyaltyStatementTriggerHandler    100%                            
+RoyaltyStatementTrigger           100%                            
+FranchiseEligibilityInvocable     90%      96,97,98,99,101,...    
+AuditSharingService               94%      61,62,63               
+StoreAuditTriggerHandler          100%                            
+StoreAuditTrigger                 100%                            
+MyProfilePageController           88%      21,37,38               
+ChangePasswordController          100%                            
+ForgotPasswordController          89%      15                     
+SiteLoginController               100%                            
+SiteRegisterController            81%      39,40,43,44,45         
+ErpMockInvoiceApi                 78%      12,15,16,51,52,...     
+ErpSyncService                    85%      73,91,101,144,145,...  
+ErpSyncFinalizer                  22%      13,14,15,16,17,...     
+ErpInvoiceSyncQueueable           89%      90,91,92,93,94,...     
+ErpBillingClient                  98%      26                     
+FranchiseOpsConsoleController     89%      190,191,192,202,217,...
+
+
+=== Test Setup Time by Test Class for Run 707g700001H0w0P
+TEST SETUP METHOD NAME                   SETUP TIME
+───────────────────────────────────────  ──────────
+FranchiseOpsConsoleControllerTest.setup  2274      
+AuditSharingServiceTest.setup            1290      
+
+
+=== Test Summary
+NAME                 VALUE                                      
+───────────────────  ───────────────────────────────────────────
+Outcome              Passed                                     
+Tests Ran            127                                        
+Pass Rate            100%                                       
+Fail Rate            0%                                         
+Skip Rate            0%                                         
+Test Run Id          707g700001H0w0P                            
+Test Setup Time      3564 ms                                    
+Test Execution Time  59838 ms                                   
+Test Total Time      63402 ms                                   
+Org Id               00Dg700000SUOpZEAX                         
+Username             srikantmodi2605.b3fbce714632@agentforce.com
+Org Wide Coverage    89%                                        

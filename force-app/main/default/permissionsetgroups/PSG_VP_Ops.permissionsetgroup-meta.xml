@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>VP: everything plus the three VP custom permissions</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>PSG VP Ops</label>
+    <permissionSets>PS_Audit_Execution</permissionSets>
+    <permissionSets>PS_Console_Access</permissionSets>
+    <permissionSets>PS_Core_Read</permissionSets>
+    <permissionSets>PS_ERP_Access</permissionSets>
+    <permissionSets>PS_Outlet_Management</permissionSets>
+    <permissionSets>PS_Royalty_Finance</permissionSets>
+    <permissionSets>PS_VP_Controls</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

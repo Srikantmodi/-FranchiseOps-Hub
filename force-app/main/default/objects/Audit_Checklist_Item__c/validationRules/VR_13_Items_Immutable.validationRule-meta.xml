@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_13_Items_Immutable</fullName>
+    <active>true</active>
+    <description>Items of a locked audit cannot be added or changed without the reopen permission.</description>
+    <errorConditionFormula>AND(
+  NOT($Permission.Bypass_Automation),
+  NOT($Permission.Can_Reopen_Audit),
+  ISPICKVAL(Store_Audit__r.Audit_Status__c, &apos;Locked&apos;)
+)</errorConditionFormula>
+    <errorMessage>VR-13: The audit is Locked, so its checklist items cannot be added or changed.</errorMessage>
+</ValidationRule>

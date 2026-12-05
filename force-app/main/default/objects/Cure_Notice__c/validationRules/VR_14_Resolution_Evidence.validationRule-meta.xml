@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_14_Resolution_Evidence</fullName>
+    <active>true</active>
+    <description>A notice can be resolved only with notes of at least 10 characters describing the fix.</description>
+    <errorConditionFormula>AND(
+  OR(ISNEW(), ISCHANGED(Resolution_Status__c)),
+  ISPICKVAL(Resolution_Status__c, &apos;Resolved&apos;),
+  LEN(Resolution_Notes__c) &lt; 10
+)</errorConditionFormula>
+    <errorDisplayField>Resolution_Notes__c</errorDisplayField>
+    <errorMessage>VR-14: Enter Resolution Notes of at least 10 characters describing the fix before resolving this notice.</errorMessage>
+</ValidationRule>

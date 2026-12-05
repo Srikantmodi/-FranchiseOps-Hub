@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_05_Guarantee_Required</fullName>
+    <active>true</active>
+    <description>A minimum guarantee plan needs a guarantee amount.</description>
+    <errorConditionFormula>AND(
+  ISPICKVAL(Royalty_Plan_Code__c, &apos;MINGUARANTEE&apos;),
+  OR(
+    ISBLANK(Minimum_Monthly_Guarantee__c),
+    Minimum_Monthly_Guarantee__c &lt;= 0
+  )
+)</errorConditionFormula>
+    <errorDisplayField>Minimum_Monthly_Guarantee__c</errorDisplayField>
+    <errorMessage>VR-05: Enter a Minimum Monthly Guarantee greater than zero for the MINGUARANTEE plan.</errorMessage>
+</ValidationRule>

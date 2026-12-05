@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Account$Name</field>
+    </columns>
+    <columns>
+        <field>Account.Franchise_Outlets__r$Outlet_Code__c</field>
+    </columns>
+    <columns>
+        <field>Account.Franchise_Outlets__r.Store_Audits__r$Audit_Ref__c</field>
+    </columns>
+    <columns>
+        <field>Account.Franchise_Outlets__r.Store_Audits__r$Audit_Date__c</field>
+    </columns>
+    <columns>
+        <field>Account.Franchise_Outlets__r.Store_Audits__r$Audit_Status__c</field>
+    </columns>
+    <filter>
+        <criteriaItems>
+            <column>Account$Franchisee_Code__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value></value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Account.Franchise_Outlets__r.Store_Audits__r$Audit_Status__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Locked</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Account.Franchise_Outlets__r.Store_Audits__r$Audit_Date__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>LAST_N_DAYS:90</value>
+        </criteriaItems>
+        <booleanFilter>1 AND 2 AND 3</booleanFilter>
+    </filter>
+    <format>Matrix</format>
+    <groupingsAcross>
+        <field>Account.Franchise_Outlets__r.Store_Audits__r$Audit_Grade__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsAcross>
+    <groupingsDown>
+        <field>Account.Franchise_Outlets__r$Format_Label__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>R-02 Locked Audits by Format and Grade</name>
+    <reportType>Franchisees_with_Outlets_and_Store_Audits__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+</Report>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expansion_Blocked__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>System-maintained. True when the group has an open Critical or Legal Default cure notice or a statement 60 or more days overdue</inlineHelpText>
+    <label>Expansion Blocked</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

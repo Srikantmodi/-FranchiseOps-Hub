@@ -1,0 +1,93 @@
+=== Test Results
+TEST NAME                                                                                     OUTCOME  MESSAGE  RUNTIME (MS)
+--------------------------------------------------------------------------------------------  -------  -------  ------------
+ComplianceSettingsTest.defaultRecordHasTheConfiguredValues                                    Pass              30          
+ComplianceSettingsTest.penaltyTiersHonourTheGracePeriodAndTheEdges                            Pass              19          
+ComplianceSettingsTest.planRulesAreFoundByCode                                                Pass              22          
+ComplianceSettingsTest.slabsAreSortedBySequence                                               Pass              18          
+ExpansionBlockServiceTest.aStandardNoticeDoesNotBlock                                         Pass              1759        
+ExpansionBlockServiceTest.aStatementOverdueSixtyDaysBlocksAndPaymentClears                    Pass              1010        
+ExpansionBlockServiceTest.detailsExplainTheBlock                                              Pass              377         
+ExpansionBlockServiceTest.nothingToDoIsHarmless                                               Pass              5           
+ExpansionBlockServiceTest.onlyFranchiseesWhoseBlockChangedAreUpdated                          Pass              1254        
+ExpansionBlockServiceTest.openCriticalNoticeBlocksAndResolvingClears                          Pass              785         
+ExpansionBlockServiceTest.severityAndOutletChangesRecalculateBothFranchisees                  Pass              1310        
+SelectorsTest.agreementSelectorReturnsOnlyActive                                              Pass              638         
+SelectorsTest.auditSelectorReadsShareRowsAndAudits                                            Pass              2658        
+SelectorsTest.franchiseeSelectorFindsFranchisees                                              Pass              156         
+SelectorsTest.noticeSelectorSeparatesBlockingFromStandard                                     Pass              1102        
+SelectorsTest.outletSelectorCountsSlotHoldersAndActiveOutlets                                 Pass              592         
+SelectorsTest.statementSelectorFindsOverdueStatements                                         Pass              489         
+SelectorsTest.zoneSelectorReadsAndLocks                                                       Pass              80          
+EventPublisherTest.emptyOrNullInputPublishesNothing                                           Pass              37          
+EventPublisherTest.publishesManyEventsInOneCall                                               Pass              440         
+EventPublisherTest.publishesOneEventCarryingOnlyIds                                           Pass              109         
+FranchiseAgreementTriggerHandlerTest.aDraftIsAllowedButCannotBeActivatedWhileAnotherIsActive  Pass              1050        
+FranchiseAgreementTriggerHandlerTest.aSecondActiveAgreementForTheSameOutletIsRejected         Pass              270         
+FranchiseAgreementTriggerHandlerTest.fiftyOutletsWithOneAgreementEachAllSucceed               Pass              514         
+FranchiseAgreementTriggerHandlerTest.regionIsStampedFromTheOutletsZone                        Pass              231         
+FranchiseAgreementTriggerHandlerTest.twoActiveAgreementsForOneOutletInTheSameSaveAreCaught    Pass              243         
+TerritoryCapacityServiceTest.aFullZoneRejectsAMoveIntoIt                                      Pass              660         
+TerritoryCapacityServiceTest.blockedFranchiseeCannotReachTerritoryApproved                    Pass              159         
+TerritoryCapacityServiceTest.claimIgnoresAZoneThatNoLongerExists                              Pass              1160        
+TerritoryCapacityServiceTest.claimWithNothingToDoIsHarmless                                   Pass              4           
+TerritoryCapacityServiceTest.leavingASlotHoldingStatusReleasesTheSlot                         Pass              771         
+TerritoryCapacityServiceTest.movingAnOutletToAnotherZoneMovesTheSlot                          Pass              2964        
+TerritoryCapacityServiceTest.recalculateAllRepairsCountersAfterABypassedLoad                  Pass              455         
+TerritoryCapacityServiceTest.remainingSlotsReadsTheCounter                                    Pass              276         
+TerritoryCapacityServiceTest.siteAppliedDoesNotHoldASlot                                      Pass              267         
+TerritoryCapacityServiceTest.twoHundredOutletsEnterAZoneWithFiftySlots                        Pass              561         
+TriggerHandlerTest.bypassCanBeSwitchedOnAndOff                                                Pass              45          
+TriggerHandlerTest.interfaceIsImplemented                                                     Pass              7           
+TriggerHandlerTest.recursionGuardSkipsIdenticalReentryButNotRealChanges                       Pass              238         
+TriggerHandlerTest.runOutsideATriggerThrows                                                   Pass              7           
+ErrorLogServiceTest.infoRowsAreMarkedResolved                                                 Pass              117         
+ErrorLogServiceTest.logAllInsertsEveryRowAndToleratesAnEmptyList                              Pass              44          
+ErrorLogServiceTest.logExceptionKeepsTypeMessageAndStackTrace                                 Pass              48          
+ErrorLogServiceTest.logWritesOneRowWithAllFields                                              Pass              47          
+ErrorLogServiceTest.veryLongMessagesAreTruncated                                              Pass              50          
+
+
+=== Apex Code Coverage by Class
+CLASSES                           PERCENT  UNCOVERED LINES   
+--------------------------------  -------  ------------------
+FranchiseOutletSelector           100%                       
+CureNoticeSelector                100%                       
+FranchiseAgreementSelector        100%                       
+TerritoryZoneSelector             100%                       
+EventPublisher                    93%      44,45             
+ErrorLogService                   100%                       
+TriggerHandler                    89%      71,72,73,74       
+StoreAuditSelector                100%                       
+FranchiseConstants                100%                       
+RoyaltyStatementSelector          100%                       
+ComplianceSettings                92%      15,46,47          
+FranchiseeSelector                100%                       
+TerritoryCapacityService          90%      43,44,45,47,64,...
+CureNoticeTriggerHandler          100%                       
+ExpansionBlockService             94%      24,66,73,79,95,...
+FranchiseAgreementTriggerHandler  97%      33                
+FranchiseOutletTriggerHandler     94%      59,108,109,110,112
+FranchiseOutletTrigger            100%                       
+FranchiseAgreementTrigger         100%                       
+CureNoticeTrigger                 100%                       
+
+
+
+
+=== Test Summary
+NAME                 VALUE                                      
+-------------------  -------------------------------------------
+Outcome              Passed                                     
+Tests Ran            45                                         
+Pass Rate            100%                                       
+Fail Rate            0%                                         
+Skip Rate            0%                                         
+Test Run Id          707g700001GkBlg                            
+Test Setup Time      0 ms                                       
+Test Execution Time  23078 ms                                   
+Test Total Time      23078 ms                                   
+Org Id               <redacted-org-id>                         
+Username             <redacted-username>
+Org Wide Coverage    93%                                        
+

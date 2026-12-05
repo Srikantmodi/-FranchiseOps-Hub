@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Royalty_Plan_Code__c</fullName>
+    <inlineHelpText>Matches Royalty_Plan_Rule__mdt developer names</inlineHelpText>
+    <label>Royalty Plan Code</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>FLAT</fullName>
+                <default>false</default>
+                <label>FLAT</label>
+            </value>
+            <value>
+                <fullName>SLAB</fullName>
+                <default>false</default>
+                <label>SLAB</label>
+            </value>
+            <value>
+                <fullName>MINGUARANTEE</fullName>
+                <default>false</default>
+                <label>MINGUARANTEE</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

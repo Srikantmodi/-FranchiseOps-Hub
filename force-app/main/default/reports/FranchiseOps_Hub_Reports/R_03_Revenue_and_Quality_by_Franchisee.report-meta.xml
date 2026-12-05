@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <block>
+        <blockInfo>
+            <blockId>B0</blockId>
+            <joinTable>Account</joinTable>
+        </blockInfo>
+        <columns>
+            <aggregateTypes>Sum</aggregateTypes>
+            <field>Account.Franchise_Outlets__r.Royalty_Statements__r$Net_Payable__c</field>
+        </columns>
+        <columns>
+            <aggregateTypes>Sum</aggregateTypes>
+            <field>Account.Franchise_Outlets__r.Royalty_Statements__r$Outstanding__c</field>
+        </columns>
+        <format>Summary</format>
+        <name>Revenue</name>
+        <reportType>Franchisees_with_Outlets_and_Royalty_Statements__c</reportType>
+    </block>
+    <block>
+        <blockInfo>
+            <blockId>B1</blockId>
+            <joinTable>Account</joinTable>
+        </blockInfo>
+        <columns>
+            <field>Account.Franchise_Outlets__r.Cure_Notices__r$Name</field>
+        </columns>
+        <columns>
+            <field>Account.Franchise_Outlets__r.Cure_Notices__r$Severity__c</field>
+        </columns>
+        <columns>
+            <field>Account.Franchise_Outlets__r.Cure_Notices__r$Resolution_Status__c</field>
+        </columns>
+        <filter>
+            <criteriaItems>
+                <column>Account.Franchise_Outlets__r.Cure_Notices__r$Resolution_Status__c</column>
+                <columnToColumn>false</columnToColumn>
+                <isUnlocked>true</isUnlocked>
+                <operator>equals</operator>
+                <value>Open</value>
+            </criteriaItems>
+        </filter>
+        <format>Tabular</format>
+        <name>Quality</name>
+        <reportType>Franchisees_with_Outlets_and_Cure_Notices__c</reportType>
+    </block>
+    <blockInfo>
+        <blockId xsi:nil="true"/>
+        <joinTable>Account</joinTable>
+    </blockInfo>
+    <format>MultiBlock</format>
+    <groupingsDown>
+        <field>Account$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>R-03 Revenue and Quality by Franchisee</name>
+    <reportType>Franchisees_with_Outlets_and_Royalty_Statements__c</reportType>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+</Report>

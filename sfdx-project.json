@@ -3,6 +3,9 @@
     {
       "path": "force-app",
       "default": true
+    },
+    {
+      "path": "mock-erp"
     }
   ],
   "name": "sfdx-temp",

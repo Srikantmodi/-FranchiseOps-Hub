@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Regional manager: manages outlets, looks (read only) at audits, notices, agreements, statements</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>PSG Expansion Manager</label>
+    <mutingPermissionSets>MPS_Expansion_Manager</mutingPermissionSets>
+    <permissionSets>PS_Audit_Execution</permissionSets>
+    <permissionSets>PS_Console_Access</permissionSets>
+    <permissionSets>PS_Core_Read</permissionSets>
+    <permissionSets>PS_Outlet_Management</permissionSets>
+    <permissionSets>PS_Royalty_Finance</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

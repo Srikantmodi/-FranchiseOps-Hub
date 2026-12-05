@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>SR_03_Outlet_to_Finance</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>SR-03 Outlet to Finance</label>
+        <sharedTo>
+            <group>Finance_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Status__c</field>
+            <operation>notEqual</operation>
+            <value>Rejected</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>SR_04_Outlet_to_Auditors</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>SR-04 Outlet to Auditors</label>
+        <sharedTo>
+            <group>Auditor_Group</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Status__c</field>
+            <operation>equals</operation>
+            <value>Active,Suspended,Fit-Out</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

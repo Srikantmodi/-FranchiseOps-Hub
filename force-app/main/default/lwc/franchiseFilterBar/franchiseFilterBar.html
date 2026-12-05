@@ -1,0 +1,23 @@
+<template>
+    <div class="slds-grid slds-wrap slds-gutters_small slds-p-horizontal_small slds-p-vertical_x-small" role="search" aria-label="Filter outlets">
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-4">
+            <lightning-input type="search" label="Search outlet name, code or franchisee" value={searchTerm}
+                             onchange={handleSearch} variant="standard"></lightning-input>
+        </div>
+        <div class="slds-col slds-size_1-of-1 slds-small-size_1-of-3 slds-large-size_1-of-6">
+            <lightning-combobox name="region" label="Region" value={region} options={regionOptions}
+                                onchange={handlePicklist}></lightning-combobox>
+        </div>
+        <div class="slds-col slds-size_1-of-1 slds-small-size_1-of-3 slds-large-size_1-of-6">
+            <lightning-combobox name="format" label="Store format" value={format} options={formatOptions}
+                                onchange={handlePicklist}></lightning-combobox>
+        </div>
+        <div class="slds-col slds-size_1-of-1 slds-small-size_1-of-3 slds-large-size_1-of-6">
+            <lightning-combobox name="status" label="Status" value={status} options={statusOptions}
+                                onchange={handlePicklist}></lightning-combobox>
+        </div>
+        <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-6 slds-align-bottom slds-m-top_x-small">
+            <lightning-button label="Clear filters" onclick={handleClear} variant="neutral"></lightning-button>
+        </div>
+    </div>
+</template>

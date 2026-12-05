@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_07_No_Negative_Sales</fullName>
+    <active>true</active>
+    <description>Gross sales cannot be negative.</description>
+    <errorConditionFormula>Gross_Sales__c &lt; 0</errorConditionFormula>
+    <errorDisplayField>Gross_Sales__c</errorDisplayField>
+    <errorMessage>VR-07: Gross Sales cannot be negative.</errorMessage>
+</ValidationRule>
